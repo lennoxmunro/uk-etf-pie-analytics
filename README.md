@@ -34,15 +34,3 @@ A personal quantitative research and portfolio monitoring application built in *
 * **Regime & Risk Monitor:** Tracks 60-day rolling correlation matrices, 20-day sleeve volatility, 1-year portfolio beta, 1-day 95% Value-at-Risk (VaR), and tranche deployment triggers.
 * **Historical & Bootstrap Stress Testing:** Evaluates drawdown resilience across 27-year block-bootstrap simulations as well as one-click historical market shocks (**2008 GFC**, **2020 COVID Crash**, **2022 Rate Shock**).
 * **Institutional Performance Metrics:** Computes CAGR, Annualised Volatility, Excess Sharpe Ratio, Maximum Drawdown, Empirical Deflated Sharpe Ratio (DSR), and Annualised Turnover.
-
----
-
-## Architecture Overview
-
-The application is engineered with a strict separation between the desktop presentation layer and the quantitative engine so that core analytics can be ported cleanly to a web backend:
-
-| Layer | Responsibility |
-| :--- | :--- |
-| **Quantitative Engine** | Vectorised drift-band backtesting, inverse-volatility weighting, look-through overlap math, buy-only cash optimisation, and bootstrap/historical stress engines. |
-| **Data & Audit Pipeline** | Multi-source historical stitching, automated pence/pound split cleaning, local caching, and transparent proxy audit logs. |
-| **Desktop UI (`Tkinter`)** | Multi-tab analytical workspace with embedded `Matplotlib` visualisations, trade logging, and filtered 30-day market news feeds. |
