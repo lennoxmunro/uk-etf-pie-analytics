@@ -2,8 +2,6 @@
 
 A personal quantitative research and portfolio monitoring application built in **Python** (`Tkinter` + `Matplotlib`), purpose-built for **GBP-denominated, London Stock Exchange (LSE) listed ETFs** (`CSP1.L`, `IITU.L`, `VWRP.L`, `VGOV.L`, `SGLN.L`, `IUFS.L`, `IHCU.L`, `IUES.L`, `IESU.L`, `IMEU.L`, `SMEA.L`, `ISF.L`, `CUKX.L`, `EMIM.L`).
 
-> **Note:** This is a zero-code showcase repository containing application previews and architectural documentation. Source code and personal holdings data are maintained in a private repository as the quantitative engine is structured for future web commercialisation.
-
 ---
 
 ## Application Previews
